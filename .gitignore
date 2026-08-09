@@ -1,9 +1,20 @@
-```
-# Environment variables
+```gitignore
+# Compiled and binary files
+*.pyc
+__pycache__/
+
+# Dependencies
+venv/
+.venv/
 .env
 .env.local
-*.env.*
+.env.*
 
-# Streamlit
-.streamlit/secrets.toml
+# Logs and temp files
+*.log
+*.tmp
+
+# Editors
+.vscode/
+.idea/
 ```
