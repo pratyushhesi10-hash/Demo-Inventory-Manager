@@ -1,0 +1,22 @@
+[theme]
+# Forces dark mode context across all native widgets
+base = "dark"
+
+# Main accent color (Light Cyber Blue for active buttons, highlights, radios, and borders)
+primaryColor = "#38BDF8"
+
+# Main page canvas background color (Deep Navy Blue)
+backgroundColor = "#080D1A"
+
+# Sidebar, cards, popups, and search box backgrounds (Mid-tone Tech Navy)
+secondaryBackgroundColor = "#111C35"
+
+# Main typography text color (Crisp off-white for clean contrast)
+textColor = "#F8FAFC"
+
+# Standard clean font family ("sans serif" dynamically loads modern SF Pro / Inter system fonts)
+font = "sans serif"
+
+[client]
+# Cleans up the top bar for a slicker app feel
+toolbarMode = "minimal"
