@@ -424,8 +424,8 @@ UNIT_PRESETS = ["g", "kg", "mg", "ML", "LT", "mL", "L", "oz", "lb", "each", "Oth
 # DATA HELPERS
 # ============================================================
 def load_data() -> pd.DataFrame:
+    # No authentication needed for public repo reads
     headers = {
-        "Authorization": f"token {st.secrets['GITHUB_TOKEN']}",
         "Accept": "application/vnd.github+json"
     }
     try:
@@ -452,8 +452,16 @@ def load_data() -> pd.DataFrame:
 
 
 def save_data(df: pd.DataFrame) -> None:
+    # For public repos, you'll need a token to write. 
+    # If no token is available, show a warning.
+    github_token = st.secrets.get("GITHUB_TOKEN", "")
+    
+    if not github_token:
+        st.error("⚠️ Cannot save to GitHub: No GITHUB_TOKEN configured. Add it to Streamlit secrets to enable write access.")
+        return
+    
     headers = {
-        "Authorization": f"token {st.secrets['GITHUB_TOKEN']}",
+        "Authorization": f"token {github_token}",
         "Accept": "application/vnd.github+json"
     }
     
