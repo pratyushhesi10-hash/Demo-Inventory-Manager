@@ -435,14 +435,27 @@ def load_data() -> pd.DataFrame:
             csv_bytes = base64.b64decode(content_b64)
             df = pd.read_csv(io.BytesIO(csv_bytes), dtype=str, keep_default_na=False)
         elif response.status_code == 404:
-            st.sidebar.warning("⚠️ File not found on GitHub yet. Starting fresh.")
-            df = pd.DataFrame(columns=COLUMNS)
+            st.sidebar.info("ℹ️ File not found on GitHub yet. Loading from local CSV.")
+            # Fall back to local CSV file
+            try:
+                df = pd.read_csv("chemical_database.csv", dtype=str, keep_default_na=False)
+            except FileNotFoundError:
+                st.sidebar.warning("⚠️ No local CSV found either. Starting fresh.")
+                df = pd.DataFrame(columns=COLUMNS)
         else:
             st.error(f"⚠️ GitHub API error while loading data ({response.status_code})")
-            df = pd.DataFrame(columns=COLUMNS)
+            # Fall back to local CSV file on GitHub error
+            try:
+                df = pd.read_csv("chemical_database.csv", dtype=str, keep_default_na=False)
+            except FileNotFoundError:
+                df = pd.DataFrame(columns=COLUMNS)
     except Exception as e:
         st.sidebar.error(f"⚠️ Could not reach GitHub: {e}")
-        df = pd.DataFrame(columns=COLUMNS)
+        # Fall back to local CSV file on exception
+        try:
+            df = pd.read_csv("chemical_database.csv", dtype=str, keep_default_na=False)
+        except FileNotFoundError:
+            df = pd.DataFrame(columns=COLUMNS)
 
     for col in COLUMNS:
         if col not in df.columns:
