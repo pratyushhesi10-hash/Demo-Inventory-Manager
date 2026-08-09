@@ -1,0 +1,514 @@
+Barcode #,Material,Remarks,Location,Lot #,CAS #,Container size,Unit of measure,Physical state,Storage device,Date received,Qty
+ADE-0001,"Phosphoric acid, 85% aqueous solution",,Acid cabinet,N23K019,7664-38-2,500.0,ML,liquid,plastic bottle,2024-11-04,1
+ADE-0002,Buffered oxide etchant (BOE) 10:1,,Acid Cabinet,MKCX7932,"12125-01-8, 7664-39-3",1.0,LT,liquid,plastic bottle,2025-07-16,1
+ADE-0003,"Titanium isopropoxide, 97%",,Acid Cabinet,BCCN8345,546-68-9,100.0,ML,liquid,glass bottle,2026-06-03,1
+ADE-0004,"Potassium hydroxide solution, 45 wt%",Sigma,Base cabinet,MKCX6471,,1.0,LT,liquid,plastic bottle,2025-10-10,1
+ADE-0005,Procion fiber reactive dye, lemon yellow,Bin 1,,,4.0,oz,powder,plastic bottle,,1
+ADE-0006,Procion fiber reactive dye, Fuchsia,Bin 1,,,4.0,oz,powder,plastic bottle,,1
+ADE-0007,Procion fiber reactive dye, Bright orange,Bin 1,,,4.0,oz,powder,plastic bottle,,1
+ADE-0008,Procion fiber reactive dye, super blue,Bin 1,,,4.0,oz,powder,plastic bottle,,1
+ADE-0009,Procion fiber reactive dye, Turquoise,Bin 1,,,4.0,oz,powder,plastic bottle,,1
+ADE-0010,Procion fiber reactive dye, Clear red,Bin 1,,,4.0,oz,powder,plastic bottle,,1
+ADE-0011,P4VP - linear, Mw = 200K,Bin 1,24,25232-41-1,25.0,g,powder,plastic bottle,,1
+ADE-0012,P2VP - linear, Mw = 200K,Bin 1,,25014-15-7,25.0,g,powder,plastic bottle,,1
+ADE-0013,PVA, Mw = 86000,Bin 1,A0244853,9002-89-5,25.0,g,powder,glass bottle,,1
+ADE-0014,P4VP - Butyl Methaacrylate," Mw = 418KDa, Mw/Mn = 2.76",Bin 1,880301001,,50.0,g,powder,glass bottle,,1
+ADE-0015,Polypropylene (syndiotactic), Melt index 2.2,Bin 1,05009PN,9003-07-0,100.0,g,powder,plastic bottle,,1
+ADE-0016,PVDF, fluorine content 59%,Bin 1,24,24937-79-9,100.0,g,powder,plastic bottle,,1
+ADE-0017,"2,2'-Dipyridyl"," 99%, Mw = 156.19",Bin 1,A017968801,366-18-7,10.0,g,powder,glass bottle,,1
+ADE-0018,Copper Chloride dihydrate,,Bin 1,G09P02,10125-13-0,100.0,g,powder,plastic bottle,,1
+ADE-0019,Poly(vinyl methyl ketone),,Bin 1,21,25038-87-3,10.0,g,powder,glass bottle,,1
+ADE-0020,Surfactant free white CML Latex, D(um) = 0.26,Bin 1,969.1,,15.0,ml,liquid,plastic bottle,,1
+ADE-0021,Surfactant free Fluorescent Blue Carboxyl Latex, D(um) = 0.31,Bin 1,7-FLB-300.1,,15.0,ml,liquid,plastic bottle,,1
+ADE-0022,Polyglycolic acid,,Bin 1,467548,,5.0,g,powder,glass bottle,,1
+ADE-0023,Polyethylenimine 80%,,Bin 10,1003403274,26658-46-8,100.0,G,liquid,glass bottle,2022-11-14,1
+ADE-0024,Vanadyl oxalate,99 %,Bin 10,A24X05221,15500-04-8,25.0,g,powder,glass bottle,2024-07-19,1
+ADE-0025,"Octadecyl 3-(3,5-di-tert-butyl-4-hydroxyphenyl)propionate",,Bin 10,MKCW0680,2082-79-3,100.0,g,powder,plastic bottle,2024-09-10,1
+ADE-0026,"Bis(2,2,6,6-tetramethyl-4-piperidyl) sebacate",,Bin 10,MKCL7950,52829-07-9,100.0,g,powder,plastic bottle,2024-09-19,1
+ADE-0027,Polyvinyl butyral,,Bin 10,,63148-65-2,100.0,g,powder,plastic bottle,,1
+ADE-0028,Polypropylene, isotactic,Bin 10,200300629-39A,,10.0,g,granules,glass bottle,,1
+ADE-0029,Polypropylene, isotactic,Bin 10,200300629-39B,,10.0,g,sheets,glass bottle,,1
+ADE-0030,Poly(styrene-b-methyl methacrylate), Mn = PS(37000)-PMMA(37000),Bin 10,P3968-SMMA,,1.0,g,powder,glass bottle,,1
+ADE-0031,Poly(4-bromostyrene), Mw = 60K,Bin 10,23,24936-50-3,5.0,g,powder,glass bottle,,1
+ADE-0032,Iron(III) bromide,,Bin 10,08309CH,10031-26-2,50.0,g,powder,glass bottle,,1
+ADE-0033,Hydroxy terminated Deuterated Polystyrene-d8, Mw = 76600,Bin 10,P2781-dPSOH,,1.0,g,powder,glass bottle,,1
+ADE-0034,"5,5'-dibromo-2,2'-bithiophene",99 %,Bin 10,10018BJ,4805-22-5,5.0,g,powder,glass bottle,,1
+ADE-0035,Poly(vinyl acetate)," Mw = 100,000",Bin 10,MKC85065,9003-20-7,25.0,g,granules,plastic bottle,,1
+ADE-0036,Poly(vinyl chloride),,Bin 10,03309MY,9002-86-2,25.0,g,powder,plastic bottle,,1
+ADE-0037,Poly(ethylene terephthalate),,Bin 10,,,5.0,g,granules,glass bottle,,1
+ADE-0038,"Poly(2-vinylpyridine), narrow distriubution", Mw = 4050,Bin 10,1,25014-15-7,1.0,g,powder,glass bottle,,1
+ADE-0039,Polystyrene, Mw = 22000,Bin 10,P2936-S,,5.0,g,powder,glass bottle,,1
+ADE-0040,Monohydroxy terminated Polystyrene, Mw = 24000,Bin 10,P2756-SOH,,1.0,g,powder,glass bottle,,1
+ADE-0041,Monocarboxy terminated Polystyrene, Mw = 50400,Bin 10,P2824-SCOOH,,1.0,g,powder,glass bottle,,1
+ADE-0042,Monohydroxy terminated Polystyrene, Mw = 4900,Bin 10,P1497-SOH,,1.0,g,powder,glass bottle,,1
+ADE-0043,Polystyrene, Mw = 104000,Bin 10,,,1.0,g,powder,glass bottle,,1
+ADE-0044,Poly(styrene-alt-methyl methacrylate),,Bin 10,P1603-SMMA,,1.0,g,solid,glass bottle,,1
+ADE-0045,"Polystyrene standard, narrow distribution", Mw = 8400,Bin 10,2,9003-53-6,1.0,g,powder,glass bottle,,1
+ADE-0046,"Polystyrene standard, narrow distribution", Mw = 19300,Bin 10,2,9003-53-6,1.0,g,powder,glass bottle,,1
+ADE-0047,"Poly(2-vinylpyridine), narrow distriubution", Mw = 219000,Bin 10,291004002,25014-15-7,1.0,g,powder,glass bottle,,1
+ADE-0048,"Poly(2-vinylpyridine) standard, narrow distribution"," Mw = 1,220,000",Bin 10,2,25014-15-7,1.0,g,flakes,glass bottle,,1
+ADE-0049,"Polystyrene standard, narrow distribution"," Mw = 1,571,000",Bin 10,2,9003-53-6,1.0,g,powder,glass bottle,,1
+ADE-0050,"Poly(2-vinylpyridine), narrow distribution", Mw = 35900,Bin 10,291003002,25014-15-7,1.0,g,powder,glass bottle,,1
+ADE-0051,Polystyrene," Mw = 138,000",Bin 10,P5157-S,,1.0,g,granules,glass bottle,,1
+ADE-0052,Polystyrene, Mw = 59000,Bin 10,P2445-S,,5.0,g,solid,glass bottle,,1
+ADE-0053,"Light emitting polymer, F8BT",,Bin 10,06B128C,,100.0,mg,powder,glass bottle,,1
+ADE-0054,"Light emitting polymer, ADS121BE",,Bin 10,03H014PA,,100.0,mg,powder,glass bottle,,1
+ADE-0055,Poly(ethylene terephthalate),,Bin 10,,,10.0,g,granules,ziploc bag,,1
+ADE-0056,"PC, PBT, PC/PBT",,Bin 10,,,25.0,g,granules,ziploc bag,,1
+ADE-0057,"Polystyrene standard, narrow distribution",Mw = 19400,Bin 10,710202004,9003-53-6,1.0,g,powder,glass bottle,,1
+ADE-0058,"Poly(2-vinylpyridine) standard, narrow distribution",Mw = 38600,Bin 10,711108003,25014-15-7,500.0,mg,powder,glass bottle,,2
+ADE-0059,"Potassium hydroxide pellets, 99.98%",,Bin 11,A0405821,1310-58-3,100.0,g,pellets,plastic bottle,2019-11-14,1
+ADE-0060,DEAE-Sephadex,,Bin 11,324823,39455-31-7,50.0,g,powder,plastic bottle,2024-07-08,1
+ADE-0061,Boric Acid,,Bin 11,399493,10043-35-3,100.0,G,powder,plastic bottle,2025-01-24,1
+ADE-0062,"Polyvinyl alcohol, 99%+ hydrolyzed",,Bin 11,MKCW8490,9002-89-5,500.0,G,powder,plastic bottle,2025-01-24,1
+ADE-0063,Silicic Acid,,Bin 11,MKCL9565,,25.0,MG,powder,glass bottle,2025-10-02,1
+ADE-0064,"Aluminum nitrate nonahydrate, 98+%",,Bin 11,MKCT1772,7784-27-2,100.0,g,powder,plastic bottle,2026-02-05,1
+ADE-0065,Tetrabutylammonium hexafluorophosphate,,Bin 11,BCCK4915,3109-63-5,5.0,g,powder,plastic bottle,2026-04-01,1
+ADE-0066,ACF Metals C foils 25ug/cm2,,Bin 11,,,5.0,g,sheets,plastic bottle,,1
+ADE-0067,"Boron Carbide Powder 10.5 um, 800 Grit/125 grams (South Bay Tech)",,Bin 11,BP10-125,12069-32-8,125.0,g,powder,plastic bottle,,1
+ADE-0068,"Polyethylene, Mn ~ 1100 kDa",,Bin 11,,9002-88-4,,,powder,glass bottle,,1
+ADE-0069,Sodium bicarbonate,,Bin 2,14995,144-55-8,500.0,g,powder,plastic bottle,,1
+ADE-0070,Polybutadiene-co-acrylonitrile,,Bin 2,1,68891-46-3,250.0,gm,liquid,glass bottle,,1
+ADE-0071,Molecular sieves," 4 Ang, 4 to 8 mesh",Bin 2,A018288701,,1.0,kg,granules,glass bottle,,1
+ADE-0072,Epotek 377 part A,,Bin 2,41-2385,,200.0,ml,liquid,glass bottle,,1
+ADE-0073,Epotek 377 part B,,Bin 2,76-2385,,200.0,ml,liquid,glass bottle,,1
+ADE-0074,Polyetherimide,,Bin 2,MKCG8789,61128-46-9,250.0,g,granules,plastic bottle,,1
+ADE-0075,Aluminium oxide,,Bin 2,A0212598001,1344-28-1,1.0,kg,powder,plastic bottle,,1
+ADE-0076,PVAc Aldrich," 18, 248-6 (unmarked bottle)",Bin 2,,,250.0,g,pellets,glass bottle,,1
+ADE-0077,Acrylamide,,Bin 2,BCBV8076,79-06-1,25.0,g,powder,glass bottle,,1
+ADE-0078,Tetrabutylammonium tetrafluoroborate, Mw = 329.28,Bin 2,1308005,,25.0,g,powder,plastic bottle,,1
+ADE-0079,Polyethyl methaacrylate-co-methyl methacrylate,Mw = 310K,Bin 2,2,25685-29-4,250.0,g,powder,plastic bottle,,1
+ADE-0080,Polyethylene oxide, Mw = 600K,Bin 2,MKBL2567V,25322-68-3,5.0,g,powder,glass bottle,,1
+ADE-0081,"Polyisoprene, trans",,Bin 2,6,9003-31-3,50.0,g,pellets,glass bottle,,1
+ADE-0082,"Polyethylene succinate, granular",,Bin 2,15,25569-53-3,25.0,g,powder,glass bottle,,1
+ADE-0083,Aluminium oxide,,Bin 3,A0206326001,1344-28-1,1.0,kg,powder,plastic bottle,,1
+ADE-0084,ZnO uncoated, 10 nm PPS (Meliorum),Bin 3,,,1.0,g,powder,plastic bottle,,1
+ADE-0085,Calcium hydride," 0-2 mm, Mw = 42.09",Bin 3,A017305401,7789-78-8,100.0,g,granules,plastic bottle,,1
+ADE-0086,Sodium iodide,,Bin 3,MKBB9713,7681-82-5,100.0,g,powder,glass bottle,,1
+ADE-0087,Copper(I) bromide,99.999 %,Bin 3,12013BB,7787-70-4,10.0,g,solid,plastic bottle,,1
+ADE-0088,Phosphate buffered saline,,Bin 3,073K8201,,200.0,g,powder,sachets,,1
+ADE-0089,"Zinc powder, purum",,Bin 3,73550,7440-66-6,1.0,kg,powder,plastic bottle,,1
+ADE-0090,"Polypropylene, atactic",,Bin 3,1,9003-07-0,250.0,g,solid,glass bottle,,1
+ADE-0091,"Inhibitor-remover replacement packing, for removing tert-butylcatechol",,Bin 3,07229JB,1344-28-1,250.0,g,powder,glass bottle,,1
+ADE-0092,Titanium(IV) oxide,,Bin 3,MKCR7491,13463-67-7,100.0,g,powder,glass bottle,,1
+ADE-0093,"Polyacrylic acid, sodium salt",,Bin 3,06529TF,9003-04-7,100.0,g,powder,glass bottle,,1
+ADE-0094,Potassium iodide,,Bin 3,82870,7681-11-0,100.0,g,powder,plastic bottle,,1
+ADE-0095,Copper(II) bromide anhydrous, 99+%,Bin 3,A0207314001,7789-45-9,100.0,g,powder,glass bottle,,1
+ADE-0096,Potassium hydroxide pellets (certified ACS),,Bin 4,21062,1310-58-3,500.0,g,pellets,plastic bottle,,1
+ADE-0097,MSR-1 Economy Moisture trap Refill (Alumina Sodium oxide silica gel),,Bin 4,,,450.0,ml,granules,plastic bottle,,1
+ADE-0098,Tetrabutylammonium hexafluorophosphate,,Bin 4,1414270,3109-63-5,100.0,g,powder,plastic bottle,,1
+ADE-0099,Sodium acetate anhydrous ,,Bin 4,447735/1,127-09-3,250.0,g,powder,plastic bottle,,1
+ADE-0100,Aluminum oxide,99.5 %,Bin 4,L27Q024,,100.0,g,powder,plastic bottle,,1
+ADE-0101,"Aluminum oxide, nanopowder",,Bin 4,06114PD,1344-28-1,50.0,g,powder,plastic bottle,,1
+ADE-0102,Potassium Iodide,,Bin 4,23195-44,7681-11-0,100.0,g,powder,plastic bottle,,1
+ADE-0103,Lithium Fluoride,99.995 %,Bin 4,MKAA0100,7789-24-4,100.0,g,solid,plastic bottle,,1
+ADE-0104,Sodium hydroxide,,Bin 4,SLCP6516,1310-73-2,500.0,g,pellets,plastic bottle,,1
+ADE-0105,"Polyethylene, low density",,Bin 4,MKCQ7391,9002-88-4,250.0,g,granules,plastic bottle,,1
+ADE-0106,"Calcium Chloride, flake",,Bin 4,S79942-3,10035-04-8,500.0,g,flake,plastic bottle,,1
+ADE-0107,Zinc acetate dihydrate,,Bin 5,BCCM3318,5970-45-6,250.0,g,powder,plastic bottle,2026-02-04,1
+ADE-0108,"Polydimethylsiloxane, diaminopropyl terminated", Mw = 25000,Bin 5,1,106214-84-0,25.0,g,liquid,glass bottle,,1
+ADE-0109,"1,3,5-Trichlorobenzene ",99 %,Bin 5,STBH8643,108-70-3,100.0,g,powder,plastic bottle,,1
+ADE-0110,Polydimethylsiloxane,,Bin 5,11,63148-62-9,500.0,g,liquid,glass bottle,,1
+ADE-0111,Copper(I) bromide,98 %,Bin 5,09408TB,7787-70-4,250.0,g,solid,glass bottle,,1
+ADE-0112,Poly(ethylene-co-propylene),,Bin 5,05526JI,9010-79-1,100.0,g,pellets,glass bottle,,1
+ADE-0113,Poly(2-hydroxyethyl methaacrylate),Mw = 300K,Bin 5,401129056,25249-16-5,100.0,g,powder,plastic bottle,,1
+ADE-0114,Phenylacetic acid,99 %,Bin 5,22304PR,103-82-2,100.0,g,powder,plastic bottle,,1
+ADE-0115,Zinc acetate dihydrate,,Bin 5,BCBQ9162V,5970-45-6,250.0,g,powder,plastic bottle,,1
+ADE-0116,Polyvinyl butyral,,Bin 5,23507,63148-65-2,50.0,g,powder,plastic bottle,,1
+ADE-0117,"Polydimethylsiloxane, dihydroxy terminated", Mw = 110K,Bin 5,2,70131-67-8,50.0,g,liquid,glass bottle,,1
+ADE-0118,SWNT,,Bin 5,,,20.0,g,powder,plastic bottle,,1
+ADE-0119,Poly(9-vinylcarbazole),Avg Mn 25K-50K,Bin 5,MKCF1458,25067-59-8,5.0,g,powder,glass bottle,,1
+ADE-0120,Ethylenediaminetetraacetic acid,99.995 %,Bin 5,109175,60-00-4,25.0,g,powder,plastic bottle,,1
+ADE-0121,Polymethyl methacrylate-co-methacrylic acid, Mw = 34000,Bin 5,05313LU,25086-15-1,25.0,g,powder,glass bottle,,1
+ADE-0122,Amino terminated Poly(methyl methaacrylate), Mw = 30400,Bin 5,P377-NH2,,1.0,g,powder,glass bottle,,1
+ADE-0123,"Poly(a-methylstyrene) standard, narrow dist."," Mw = 1,041,800",Bin 5,1,25014-31-7,1.0,g,powder,glass bottle,,1
+ADE-0124,Polystyrene," Mp = 10,050",Bin 5,20129-8,,1.0,g,powder,plastic bottle,,1
+ADE-0125,Zinc acetate dihydrate,,Bin 5,MKCD3805,5970-45-6,25.0,g,powder,plastic bottle,,1
+ADE-0126,Poly(methyl methaacrylate), Mw = 120K,Bin 5,MKCC9782,9011-14-7,25.0,g,powder,plastic bottle,,1
+ADE-0127,"Polystyrene standard, narrow distribution"," Mw = 111,400",Bin 5,,9003-53-6,1.0,g,powder,glass bottle,,1
+ADE-0128,"Polystyrene standard, narrow distribution"," Mw = 115,700",Bin 5,4,9003-53-6,1.0,g,powder,glass bottle,,1
+ADE-0129,"Polystyrene standard, narrow distribution"," Mw = 560,900",Bin 5,7,9003-53-6,1.0,g,powder,glass bottle,,1
+ADE-0130,Polystyrene, Mw = 12.9M,Bin 5,PS250713,,1.0,g,powder,plastic bottle,,1
+ADE-0131,n-Tetracontane,Neat,Bin 6,LA96848,,500.0,mg,powder,glass bottle,2001-05-01,1
+ADE-0132,"Poly(ethyl methacrylate), beads", Mw = 250K,Bin 6,8,9003-42-3,250.0,g,solid,plastic bottle,,1
+ADE-0133,12 oz Iron filings,,Bin 6, ,,12.0,oz,powder,plastic bottle,,1
+ADE-0134,Black iron oxide particles, 0.2um dia,Bin 6,63857,,1.0,g,powder,glass bottle,,1
+ADE-0135,Mercury, 99.99+%,Bin 6,04309ED,7439-97-6,250.0,g,liquid,plastic bottle,,1
+ADE-0136,Sodium azide, 99.99+%,Bin 6,12401MA,26628-22-8,5.0,g,powder,plastic bottle,,1
+ADE-0137,Mineral oil,,Bin 6,119H02221,8042-47-5,500.0,ml,liquid,plastic bottle,,1
+ADE-0138,"1,3-bis(diphenyl-phosphino)propane]-dichloronickel(II)",,Bin 6,04124DJ,15629-92-2,5.0,g,powder,plastic bottle,,1
+ADE-0139,SPI rocksalt, 10 mm cubes,Bin 6,1060806,,10.0,mm,solid,plastic tube,,3
+ADE-0140,SPI rocksalt, 10 mm cubes,Bin 6,1031312,,10.0,mm,solid,plastic tube,,1
+ADE-0141,"Poly(1,4-phenylene sulfide)",,Bin 6,"08919JC, MW05145",9016-75-5,5.0,g,solid,glass bottle,,1
+ADE-0142,"Poly(ethylene glycol) standard, narrow dist", Mw = 3070,Bin 6,2,25322-68-3,1.0,g,powder,glass bottle,,1
+ADE-0143,Polytetrafluoroethylene,,Bin 6,07125AN,9002-84-0,5.0,g,powder,plastic bottle,,1
+ADE-0144,Poly(methyl vinyl ether) solution,50% wt in H2O,Bin 6,MKCC6188,9003-09-2,25.0,g,liquid,plastic bottle,,1
+ADE-0145,Fullerene C-60,99.9 %,Bin 6,MKBZ0154V,99685-96-8,250.0,mg,powder,plastic bottle,,1
+ADE-0146,Hexacontane,98 %,Bin 6,"MW07205, 05507HN",7667-80-3,100.0,mg,powder,glass bottle,,1
+ADE-0147,Poly(9-vinylcarbazole)," Mw = 1,100,000K",Bin 6,MKBW1965V,25067-59-8,5.0,g,powder,plastic bottle,,1
+ADE-0148,Tricosane,99 %,Bin 6,7904101,638-67-5,1.0,g,solid,glass bottle,,1
+ADE-0149,Carbon nanotubes," single walled, Carbolex AP-grade, 12-15 Ang dia",Bin 6,"51930-8, 05112EU",,250.0,mg,powder,glass bottle,,1
+ADE-0150,Tetracontane,98 %,Bin 6,MW03471,4181-95-7,500.0,mg,flake,glass bottle,,1
+ADE-0151,"1,2-polybutadiene"," 9% cis, 3% trans, 88% vinyl",Bin 6,2,9003-17-2,1.0,g,granules,glass bottle,,1
+ADE-0152,Polystyrene standard," Mw = 1,571,000",Bin 6,2,9003-53-6,1.0,g,powder,glass bottle,,1
+ADE-0153,Tetracontane, >=95%,Bin 6,BCBV3883,4181-95-7,1.0,g,powder,glass bottle,,1
+ADE-0154,Poly(DL-lactide-co-glycolide), 85:15,Bin 6,12219PC,26780-50-7,1.0,g,granules,glass bottle,,1
+ADE-0155,Polystyrene standard, Mw = 2032,Bin 6,PS50110,,1.0,g,powder,glass bottle,,1
+ADE-0156,"1,3:2,4-Bis-O-(3,4-dimethyl-benzylidene-D-sorbitol",,Bin 6,RE4PH-TA,135861-56-2,5.0,g,powder,glass bottle,,1
+ADE-0157,Polystyrene," Mw = 2,000,000",Bin 6,MKCS1352,9003-53-6,1.0,g,powder,plastic bottle,,1
+ADE-0158,Heneicosane,98 %,Bin 6,14910KO,629-94-7,1.0,g,solid,glass bottle,,1
+ADE-0159,L-Glutathione reduced,> 98 %,Bin 6,SLCM3123,70-18-8,5.0,g,powder,plastic bottle,,1
+ADE-0160,Poly(ethylene oxide)," Mw = 600,000",Bin 6,MW08044,25322-68-3,5.0,g,powder,glass bottle,,1
+ADE-0161,Polystyrene standard, Mw = 19300,Bin 6,2,9003-53-6,1.0,g,powder,glass bottle,,1
+ADE-0162,Polyacrylonitrile,,Bin 6,134,25014-41-9,1.0,g,powder,glass bottle,,1
+ADE-0163,Polyacrylic acid," Mw = 4,000,000",Bin 6,BS11604EN,9003-01-4,5.0,g,powder,plastic bottle,,1
+ADE-0164,Phosphomolybdic acid hydrate,,Bin 6,MKBZ2586V,51429-74-4,5.0,g,solid,glass bottle,,1
+ADE-0165,"9,9,-Di-(2'-ethylhexyl)2,7-dibromofluorene",98 %,Bin 6,MW09513,188200-93-3,5.0,g,powder,glass bottle,,1
+ADE-0166,Aluminum nitrate nonahydrate,,Bin 6,MKBZ3362V,7784-27-2,10.0,g,powder,plastic bottle,,1
+ADE-0167,"P(s/V-COOH), surfactant free, mean dia = 0.29 um",,Bin 6,L990107K-686,,1.5,g,powder,plastic bottle,,1
+ADE-0168,"Polycarbonate, pellets",,Bin 6,35,111211-39-3,5.0,g,solid,glass bottle,,1
+ADE-0169,"Polyethylene glycol, standard", Mw = 1450,Bin 6,675,25322-68-3,1.0,g,liquid,glass bottle,,1
+ADE-0170,1-[3-(Dimethylamino)propyl]-3-ethyl-carbodiimide hydrochloride, 98+%,Bin 6,21810JA,25952-53-8,1.0,g,solid,glass bottle,,1
+ADE-0171,carbon nanotubes MWNTs,,Bin 6,,,1.0,g,powder,glass bottle,,1
+ADE-0172,n-Tetracontane,,Bin 6,LB46680,,500.0,mg,powder,glass bottle,,1
+ADE-0173,Hexacontane,,Bin 6,LB50554,,500.0,mg,powder,glass bottle,,1
+ADE-0174,Pentacontane,Neat,Bin 6,LB48711,,50.0,mg,powder,glass bottle,,1
+ADE-0175,n-Eicosane,Neat,Bin 6,LB47882,,1.0,g,powder,glass bottle,,1
+ADE-0176,Pentacontane,Neat,Bin 6,LB50566,,50.0,mg,powder,glass bottle,,1
+ADE-0177,Hexacosane,99 %,Bin 6,MW09021,630-01-3,1.0,g,solid,glass bottle,,1
+ADE-0178,N-Hydroxysuccinimide,97 %,Bin 6,06720AB,6066-82-6,5.0,g,powder,glass bottle,,1
+ADE-0179,Polycaprolactone,,Bin 6,"MW04034, 07829TB",24980-41-4,5.0,g,granules,glass bottle,,1
+ADE-0180,Eicosane,99 %,Bin 6,"MW07091, 11226ME",112-95-8,2.0,g,powder,glass bottle,,1
+ADE-0181,Polystyrene, Mw 59500,Bin 7,P2445-S,9003-53-6,5.0,g,powder,glass bottle,,1
+ADE-0182,Polystyrene," Mw = 73.7K, bromine terminated",Bin 7,,,50.0,g,powder,glass bottle,,1
+ADE-0183,"SAN 38% AN, Polystyene Standard (DMF)"," Mw = 81.5 kDa, Univ 48.8 kDa",Bin 7,,,50.0,g,powder,glass bottle,,1
+ADE-0184,"SAN 40% AN, Polystyene Standard (DMF)"," Mw = 100.4 kDa, Univ 59.9 kDa",Bin 7,,,50.0,g,powder,glass bottle,,1
+ADE-0185,Polystyrene (ATRP), Mw = 71925,Bin 7,,,50.0,g,powder,glass bottle,,1
+ADE-0186,Polystyrene (ATRP), Mw = 53854,Bin 7,,,50.0,g,powder,glass bottle,,1
+ADE-0187,"SAN 37% AN, Polystyene Standard (DMF)"," Mw = 87.9 kDa, Univ 52.6 kDa",Bin 7,,,50.0,g,powder,glass bottle,,1
+ADE-0188,"Polystyrene sulfonate, Lithium salt"," Mw = 70K, 30% wt in H2O",Bin 7,1,9016-91-5,100.0,g,liquid,glass bottle,,1
+ADE-0189,Styrene/Butyl methacrylate," 50:50 copolymer, beads",Bin 7,5,25213-39-2,50.0,g,powder,glass bottle,,1
+ADE-0190,"Polystyrene sulfonate, Ammonium salt"," Mw = 120K, 29.61% wt. in H2O",Bin 7,1,29965-34-2,100.0,g,liquid,glass bottle,,1
+ADE-0191,Polystyrene, Mw = 22000,Bin 7,P2936-S,9003-53-6,5.0,g,powder,glass bottle,,1
+ADE-0192,"Poly(styrene-co-maleic anhydride), cumene terminated",,Bin 7,08728HN,26762-29-8,250.0,g,powder,plastic bottle,,1
+ADE-0193,Light Emitting Polymer - PKB,,Bin 7,09E037A,,1.0,g,powder,glass bottle,,1
+ADE-0194,Poly(n-Butyl methacrylate),,Bin 7,111,9003-63-8,1.0,g,powder,glass bottle,,1
+ADE-0195,Gallium-Indium eutectic, 99.99+%,Bin 7,MW08441,"7440-55-3 - 75%, 7440-74-6 - 25%",25.0,g,powder,plastic bottle,,1
+ADE-0196,"Polyaniline, emeraldine base"," Mw = 20,000",Bin 7,05421CD,25233-30-1,5.0,g,powder,glass bottle,,1
+ADE-0197,"Poly(thiophene-2,5-diyl), Br terminated",,Bin 7,"MW07461, 12911DH",25233-34-5,1.0,g,powder,glass bottle,,1
+ADE-0198,a-sexithiophene,,Bin 7,"MW08184, 05729DJ",88493-55-4,1.0,g,powder,glass bottle,,2
+ADE-0199,"9,9-Dioctyl-2,7-dibromofluorene",96%,Bin 7,81996KJ,198964-46-4,5.0,g,powder,glass bottle,,1
+ADE-0200,Light Emitting Polymer - PFO,,Bin 7,06C125A,,100.0,mg,powder,glass bottle,,1
+ADE-0201,Hole Transport Polymer - TFB,,Bin 7,06B099A,,100.0,mg,powder,glass bottle,,1
+ADE-0202,Thiophene polymer - PDQT,,Bin 7,06G039A,,100.0,mg,powder,glass bottle,,1
+ADE-0203,Thiophene polymer - PFT2,,Bin 7,06E052A,,100.0,mg,powder,glass bottle,,1
+ADE-0204,Light emitting polymer - MEH-PP,,Bin 7,03G037PA,,100.0,mg,powder,glass bottle,,1
+ADE-0205,Chemicaly modified Fullerene - PCBM61,,Bin 7,06E048E,,500.0,mg,powder,glass bottle,,1
+ADE-0206,Chemicaly modified Fullerene - PCBM71,,Bin 7,06C132E,,100.0,mg,powder,glass bottle,,1
+ADE-0207,Light emitting polymer - F8BT,,Bin 7,09E022A,,1.0,g,powder,glass bottle,,1
+ADE-0208,Hole transport polymer - TB,,Bin 7,06F042B,,100.0,mg,powder,glass bottle,,1
+ADE-0209,Thiophene polymer - PMHT,,Bin 7,06H038A,,100.0,mg,powder,glass bottle,,1
+ADE-0210,Carbon nanotubes," 10-20 nm dia, length = 1-5 um, 95% purity",Bin 7,D1020L15,,1.0,g,powder,glass bottle,,1
+ADE-0211,"Polystyrene, secondary standard"," Mw = 288,800",Bin 7,5,9003-53-6,25.0,g,powder,glass bottle,,1
+ADE-0212,Gold(III) chloride hydrate, 50% Au basis,Bin 7,BCBM8604V,27988--77-8,250.0,mg,solid,glass bottle,,1
+ADE-0213,Carboxy terminated Poly(methyl methacrylate), Mw = 32000,Bin 7,P3817MMA-COOH,,1.0,g,powder,glass bottle,,1
+ADE-0214,PMMA (ATRP)," PS Standard Mw = 71.8 kDa, PMMA Standard Mw = 76.1 kDa",Bin 8,,,50.0,g,powder,glass bottle,,1
+ADE-0215,PMMA (ATRP)," PS Standard Mw = 74.7 kDa, PMMA Standard Mw = 77.3 kDa",Bin 8,,,50.0,g,powder,glass bottle,,1
+ADE-0216,PMMA (ATRP)," PS Standard Mw = 83.8 kDa, PMMA Standard Mw = 86.7 kDa",Bin 8,,,50.0,g,powder,glass bottle,,1
+ADE-0217,Poly(styrene-co-methyl methacrylate)," Mw ~ 100K-150K, ~40% styrene",Bin 8,15202MQ,25034-86-0,250.0,g,granules,glass bottle,,1
+ADE-0218,Poly(cyclohexyl methacrylate), Mw = 65K,Bin 8,13,25768-50-7,50.0,g,powder,glass bottle,,1
+ADE-0219,Polystyrene (ATRP), Mw = 40.8K,Bin 8,,,10.0,g,powder,glass bottle,,1
+ADE-0220,"Polystyrene, monocarboxy terminated"," Mw = 50,000",Bin 8,9,9003-53-6,10.0,g,powder,glass bottle,,1
+ADE-0221,13C PC (ATRP), Mw = 79.4K,Bin 8,,,10.0,g,powder,glass bottle,,1
+ADE-0222,Heparin sodium salt from porcine intestinal mucosa,,Bin 8,SLCQ1216,9041-08-1,494.0,mg,solid,plastic bottle,,1
+ADE-0223,"Polymer Standard, Polystyrene", Mp = 21K,Bin 8,20131-4,,10.0,g,powder,plastic bottle,,1
+ADE-0224,"Polymer Standard, Polystyrene", Mp = 7.2K,Bin 8,20128-3,,1.0,g,powder,plastic bottle,,1
+ADE-0225,"Polymer Standard, PMMA", Mp = 100K,Bin 8,20235-5,,1.0,g,powder,plastic bottle,,1
+ADE-0226,PMMA, Mw = 120K,Bin 8,,,10.0,g,granules,glass bottle,,1
+ADE-0227,"Polymer Standard, PMMA", Mp = 10K,Bin 8,20229-8,,1.0,g,powder,plastic bottle,,1
+ADE-0228,"Polymer Standard, PMMA", Mp = 6.9K,Bin 8,20228-7,,1.0,g,powder,plastic bottle,,1
+ADE-0229,"Polymer Standard, Polystyrene", Mp = 50.4K,Bin 8,20133-5,,1.0,g,powder,plastic bottle,,1
+ADE-0230,"Polymner Standard, PMMA", Mp = 10K,Bin 8,20229-8,,1.0,g,powder,plastic bottle,,1
+ADE-0231,Hydroxy terminated PMMA, Mw = 4400,Bin 8,P2595MMA-OH,,1.0,g,powder,glass bottle,,1
+ADE-0232,Carboxy terminated P2VP, Mw = 56K,Bin 8,P2262-2VP-COOH,,1.0,g,powder,glass bottle,,1
+ADE-0233,"PMMA, 95% isotactic", Mw = 300K,Bin 8,5,9011-14-7,5.0,g,granules,glass bottle,,1
+ADE-0234,PMMA narrow disribution, Mw = 101K,Bin 8,6,9011-14-7,1.0,g,powder,glass bottle,,1
+ADE-0235,PMMA narrow distribution," Mw = 1,554,000",Bin 8,1,9011-14-7,1.0,g,powder,glass bottle,,1
+ADE-0236,"PMMA, narrow distribution", Mw = 467K,Bin 8,3,9011-14-7,1.0,g,powder,glass bottle,,1
+ADE-0237,"PMMA, narrow distribution"," Mw = 838,300",Bin 8,2,9011-14-7,1.0,g,powder,glass bottle,,1
+ADE-0238,Poly(caprolatone), Mw = 42800,Bin 8,P1297-CL,,1.0,g,solid,glass bottle,,1
+ADE-0239,PMMA, Mw = 349900,Bin 8,P787-MMA,9011-14-7,1.0,g,powder,glass bottle,,1
+ADE-0240,PMMA, Mw = 42500,Bin 8,P2718-MMA,9011-14-7,1.0,g,powder,glass bottle,,1
+ADE-0241,PMMA, Mw = 33300,Bin 8,P2735-MMA,9011-14-7,1.0,g,powder,glass bottle,,1
+ADE-0242,Deuterated PMMA-d8, Mw = 136000,Bin 8,P3623-dPMMA,,1.0,g,powder,glass bottle,,1
+ADE-0243,Poly ethyl methacrylate, Mw = 28000,Bin 8,P1162-EtMA,,1.0,g,solid,glass bottle,,1
+ADE-0244,Carboxy terminated PMMA," isotactic content > 95%, Mw = 41000",Bin 8,P3878-iMMA-COOH,,1.0,g,powder,glass bottle,,1
+ADE-0245,Amino Terminated PMMA, Mw = 34500,Bin 8,P3820-MMANH2,,1.0,g,granules,glass bottle,,1
+ADE-0246,Poly(sodium 4-styrenesulfonate) (NaPSS), Mw = 70K,Bin 9,BCCJ5663,25704-18-1,100.0,g,powder,plastic bottle,2023-08-22,1
+ADE-0247,"2,5-BIS-(4-Bromo-phenyl)-Thiophene",,Bin 9,63574-85-6,,50.0,mg,powder,glass bottle,,1
+ADE-0248,"5,5''-dibromo-2,2':5',2'-terthiophene",97 %,Bin 9,MW093301,98057-08-0,500.0,mg,powder,glass bottle,,1
+ADE-0249,PMMA, Mw = 112300,Bin 9,,,1.0,g,solid,glass bottle,,1
+ADE-0250,Carboxy terminated deuterated Polystyrene-d8, Mw = 58300,Bin 9,P6024-dSCOOH,,1.0,g,powder,glass bottle,,1
+ADE-0251,Poly(styrene-b-methyl methacrylate), Mn = PS(130700)-PMMA(46000),Bin 9,P723-SMMA,,1.0,g,powder,glass bottle,,1
+ADE-0252,Deuterated PMMA-d8, Mw = 93000,Bin 9,P2292C-dMMA,,1.0,g,powder,glass bottle,,1
+ADE-0253,Atactic PMMA, Mw = 151000,Bin 9,P9140B-MMA,,1.0,g,solid,glass bottle,,1
+ADE-0254,P4VP, Mw = 82500,Bin 9,P1030-4VP,,1.0,g,solid,glass bottle,,1
+ADE-0255,"Polystyrene, monocarboxy terminated", Mw = 13000,Bin 9,7,9003-53-6,10.0,g,powder,glass bottle,,1
+ADE-0256,PMMA (ATRP)," PS standard 87.8 kDa, PMMA (Univ calib.) = 90.9, 58% syndiotactic, 38% heterotactic, 4% isotactic",Bin 9,,,50.0,g,solid,glass bottle,,1
+ADE-0257,Styrene/acrylonitrile copolymer," acrylonitrile content 25%, pellets",Bin 9,2,9003-54-7,100.0,g,granules,plastic bottle,,1
+ADE-0258,"Polystyrene, monohyoxy terminated"," Mw = 100,000",Bin 9,6,9003-53-6,25.0,g,powder,plastic bottle,,1
+ADE-0259,Poly(4-methylstyrene), Mw = 72000,Bin 9,TS14812TR,24936-41-2,10.0,g,powder,glass bottle,,1
+ADE-0260,"PS, Br end", Mn = 74.6K,Bin 9,,,25.0,g,granules,glass bottle,,1
+ADE-0261,Polystyrene, Mw = 12200,Bin 9,P2704-S,,1.0,g,powder,glass bottle,,1
+ADE-0262,Polystyrene, Mw = 73000,Bin 9,P471-St,,5.0,g,granules,glass bottle,,1
+ADE-0263,Carboxy terminated Polystyrene, Mw = 1200,Bin 9,P3748-SCOOH,,1.0,g,powder,glass bottle,,1
+ADE-0264,Deuterated Polystyrene-d8," Mw = 2000,000",Bin 9,P3586F1-dPS,,1.0,g,solid,glass bottle,,1
+ADE-0265,Deuterated Polystyrene-d8, Mw = 82800,Bin 9,P4260-dPS,,1.0,g,solid,glass bottle,,1
+ADE-0266,"Polystyrene, monohydroxy terminated", Mw = 10000,Bin 9,3,90003-53-6,25.0,g,powder,glass bottle,,1
+ADE-0267,Amino terminated Polystyrene, Mw = 17500,Bin 9,P3949-SNH2,,1.0,g,powder,glass bottle,,1
+ADE-0268,Poly(vinyl methyl ether)," Mw = 90K, fused mass",Bin 9,1,9003-09-2,100.0,g,solid,plastic bottle,,1
+ADE-0269,P2VP Standard (Anionic), Mw = 92.6kDa,Bin 9,,,25.0,g,solid,glass bottle,,1
+ADE-0270,"2,7-Dibromofluorene",97,Bin 9,MW09185,16433-88-8,5.0,g,powder,glass bottle,,1
+ADE-0271,Poly(vinyl alcohol)," Mw ~ 89K-98K, 99+% hydrolyzed",Bin 9,MKCC9501,9002-89-5,25.0,g,powder,plastic bottle,,1
+ADE-0272,Poly(4-vinylpyridine-co-butyl methacrylate), Mw = 252 kDa,Bin 9,781212003,,50.0,g,powder,glass bottle,,1
+ADE-0273,Deuterated Polystyrene-d8, Mw = 139900,Bin 9,P12195-dPS,,1.0,g,powder,glass bottle,,1
+ADE-0274,Poly(2-vinylpyridine-co-styrene)," Mw = 200K, powder",Bin 9,32,24980-54-9,25.0,g,powder,glass bottle,,1
+ADE-0275,Copper(I) bromide,99.999 %,Bin 9,MW06131,7787-70-4,10.0,g,solid,plastic bottle,,1
+ADE-0276,Polystyrene, Mw = 138K,Bin 9,P5157-S,,1.0,g,granules,glass bottle,,1
+ADE-0277,Polyacenaphthylene," Mw = 5000-10000, powder",Bin 9,09611LB,25036-01-5,5.0,g,powder,glass bottle,,1
+ADE-0278,"Poly(2-vinylpyridine) standard, narrow distribution", Mw = 514000,Bin 9,1,25014-15-7,1.0,g,powder,glass bottle,,1
+ADE-0279,"Polystyrene standard, narrow distribution",Mw = 1571000,Bin 9,2,9003-53-6,1.0,g,powder,glass bottle,,1
+ADE-0280,"Reagent Alcohol (Ethanol), anhydrous",,Flammable Cabinet,SHBH7908,64-17-5,1.0,LT,liquid,glass bottle,2017-07-12,1
+ADE-0281,Ethanolamine,,Flammable Cabinet,MKBZ2590V,141-43-5,500.0,ML,liquid,glass bottle,2017-10-16,1
+ADE-0282,"(-)-Ethyl L-lactate, 98%",,Flammable Cabinet,MKCC4040,687-47-8,100.0,G,liquid,glass bottle,2017-11-01,1
+ADE-0283,"1,2,4-Trimethylbenzene, 98%",,Flammable Cabinet,WXBC3283V,95-53-6,500.0,ML,liquid,glass bottle,2017-12-20,1
+ADE-0284,"Butyl acetate, anhydrous, >99%",,Flammable Cabinet,SHBJ6606,123-86-4,1.0,LT,liquid,glass bottle,2018-01-24,1
+ADE-0285,"p-Xylene, anhydrous, >99%",,Flammable Cabinet,SHBJ0052,106-42-3,100.0,ML,liquid,glass bottle,2018-03-28,1
+ADE-0286,1-Pentanol,,Flammable Cabinet,BCBT5623,71-41-0,250.0,ML,liquid,glass bottle,2018-03-29,1
+ADE-0287,"1,2-Dichloroethane, anhydrous, 99.8%",,Flammable Cabinet,SHBJ2854,107-06-2,1.0,LT,liquid,glass bottle,2018-04-15,1
+ADE-0288,"ZnO2, aqueous soln.",,Flammable Cabinet,,,500.0,G,liquid,glass bottle,2018-06-01,1
+ADE-0289,(R)-(+)-Limonene,,Flammable Cabinet,MKCB4024,5989-27-5,100.0,ML,liquid,glass bottle,2018-09-06,1
+ADE-0290,Pyridine,,Flammable Cabinet,183021,110-86-1,500.0,ML,liquid,glass bottle,2019-01-17,1
+ADE-0291,"1-Butanol, 99.8%",,Flammable Cabinet,SHBK4786,71-36-3,100.0,ML,liquid,glass bottle,2019-05-22,1
+ADE-0292,"Cyclohexane, 99%",,Flammable Cabinet,A0380907,110-82-7,500.0,ML,liquid,glass bottle,2019-05-22,1
+ADE-0293,1-Chloronapthalene,,Flammable Cabinet,STBJ0666,90-13-1,100.0,G,liquid,glass bottle,2019-05-30,1
+ADE-0294,"Benzonitrile, 99%",,Flammable Cabinet,STBJ1492,100-47-0,100.0,ML,liquid,glass bottle,2019-08-06,1
+ADE-0295,Paraffin Oil,,Flammable Cabinet,226417,8012-95-1,500.0,ML,liquid,glass bottle,2020-02-20,1
+ADE-0296,"Ethanolamine, >99.5%",,Flammable Cabinet,SHBJ7638,141-43-5,100.0,ML,liquid,glass bottle,2020-06-01,1
+ADE-0297,2-Butanone,,Flammable Cabinet,SHBK9610,78-93-3,1.0,LT,liquid,glass bottle,2020-06-04,1
+ADE-0298,"Cyclohexanone, >99.0%",,Flammable Cabinet,MKCK9077,108-94-1,500.0,ML,liquid,glass bottle,2020-09-29,1
+ADE-0299,(R)-(+)-Limonene,,Flammable Cabinet,MKCG4740,5989-27-5,500.0,ML,liquid,glass bottle,2020-10-21,1
+ADE-0300,"2,6-Dimethylanisole 98%",,Flammable Cabinet,S62186,1004-66-6,100.0,G,liquid,glass bottle,2020-10-22,1
+ADE-0301,"Tetraethyl orthosilicate, >99.0%",,Flammable Cabinet,BCCD5673,78-10-4,250.0,ML,liquid,glass bottle,2020-10-29,1
+ADE-0302,"Dichloromethane, 99.6%",,Flammable Cabinet,B0541411A,75-09-2,500.0,ML,liquid,glass bottle,2021-03-01,1
+ADE-0303,"Tin oxide, 15% in H2O",,Flammable Cabinet,M21H020,18282-10-5,500.0,G,liquid,glass bottle,2021-07-14,1
+ADE-0304,"Methanol, anhydrous, 99.9%",,Flammable Cabinet,S09G716,67-56-1,1.0,LT,liquid,glass bottle,2021-09-07,1
+ADE-0305,Carbon disulfide,,Flammable Cabinet,SHBJ6800,75-15-0,100.0,ML,liquid,glass bottle,2021-10-21,1
+ADE-0306,Ethanolamine,,Flammable Cabinet,SHBL6644,141-43-5,100.0,ML,liquid,glass bottle,2022-02-18,1
+ADE-0307,"Cyclohexane, 99%",,Flammable Cabinet,SHBN1844,110-82-7,1.0,LT,liquid,glass bottle,2022-05-27,1
+ADE-0308,"m-Xylene, anhydrous, >99%",,Flammable Cabinet,SHBN6673,108-38-3,100.0,ML,liquid,glass bottle,2022-07-06,1
+ADE-0309,"4-Chlorotoluene, 98%",,Flammable Cabinet,BCCG9286,106-43-4,100.0,G,liquid,glass bottle,2022-07-06,1
+ADE-0310,"Mesitylene, 98%",,Flammable Cabinet,BCCG2391,108-67-8,100.0,ML,liquid,glass bottle,2022-07-06,1
+ADE-0311,Dimethyl sulfoxide,,Flammable Cabinet,SHBQ2243,67-68-5,100.0,ML,liquid,glass bottle,2023-03-21,1
+ADE-0312,"Dimethyl sulfoxide, anhydrous, >99.9%",,Flammable Cabinet,SHBQ2243,67-68-5,100.0,ML,liquid,glass bottle,2023-03-21,1
+ADE-0313,Diiodomethane,,Flammable Cabinet,S8194953-233,75-11-6,25.0,ML,liquid,glass bottle,2023-04-07,1
+ADE-0314,Ethylene glycol,,Flammable Cabinet,23221-1,107-21-2,500.0,ML,liquid,glass bottle,2023-07-27,1
+ADE-0315,Acetone,,Flammable Cabinet,SHBP8777,67-64-1,1.0,LT,liquid,glass bottle,2023-09-06,1
+ADE-0316,"2-Methoxyethanol, anhydrous, 99.8%",,Flammable Cabinet,SHBQ4949,109-86-4,1.0,LT,liquid,glass bottle,2023-11-14,1
+ADE-0317,"O-Xylene, anhydrous, >97%",,Flammable Cabinet,SHBQ9312,95-47-6,2.0,LT,liquid,glass bottle,2023-12-11,1
+ADE-0318,Aquivion D79-25BS,,Flammable Cabinet,MKCV5020,,25.0,ML,liquid,glass bottle,2024-01-05,1
+ADE-0319,"Acetonitrile, >99.8%",,Flammable Cabinet,SHBQ3599,75-05-8,2.0,LT,liquid,glass bottle,2024-01-05,1
+ADE-0320,Butylamine 99.5%,,Flammable Cabinet,MKCP3834,109-73-9,250.0,ML,liquid,glass bottle,2024-01-07,1
+ADE-0321,"Chlorobenzene, anhydrous, >99.8%",,Flammable Cabinet,SHBP7271,108-90-7,1.0,LT,liquid,glass bottle,2024-01-24,1
+ADE-0322,"1,2-Dichlorobenzene, anhydrous, 99%",,Flammable Cabinet,SHBR4439,95-50-1,100.0,ML,liquid,glass bottle,2024-02-27,1
+ADE-0323,Boron trifluoride diethyl etherate,,Flammable Cabinet,MKCS2430,109-63-7,100.0,ML,liquid,glass bottle,2024-03-22,1
+ADE-0324,"Tris(pentafluorophenyl)borane, 95%",,Flammable Cabinet,MKCS8926,1109-15-5,1.0,G,liquid,glass bottle,2024-03-22,1
+ADE-0325,"o-Xylene, >99.0%",,Flammable Cabinet,BCCH5317,95-47-6,2.5,LT,liquid,glass bottle,2024-03-25,1
+ADE-0326,"o-Xylene, >99.0%",,Flammable Cabinet,STBK9993,95-47-6,1.0,LT,liquid,glass bottle,2024-04-02,1
+ADE-0327,"Hexylamine, 99%",,Flammable Cabinet,STBL0353,111-26-2,100.0,ML,liquid,glass bottle,2024-04-12,1
+ADE-0328,"N,N-Dimethylformamide",,Flammable Cabinet,SHBR4020,68-12-2,100.0,ML,liquid,glass bottle,2024-04-15,1
+ADE-0329,"Formamide, >99.0%",,Flammable Cabinet,SHBR1731,75-12-7,100.0,ML,liquid,glass bottle,2024-04-15,1
+ADE-0330,Ethylamine solution,,Flammable Cabinet,MKCS7987,75-04-7,100.0,ML,liquid,glass bottle,2024-04-15,1
+ADE-0331,"Benzyl alcohol, anhydrous, 99.8%",,Flammable Cabinet,SHBN2779,100-51-6,100.0,ML,liquid,glass bottle,2024-04-30,1
+ADE-0332,Chloroform >99%,,Flammable Cabinet,SHBN8203,67-66-3,100.0,ML,liquid,glass bottle,2024-05-17,1
+ADE-0333,"Dichloromethane, 99.8%",,Flammable Cabinet,SHBR5394,75-09-2,100.0,ML,liquid,glass bottle,2024-05-28,1
+ADE-0334,Diethyl ether,,Flammable Cabinet,SHBR0552,60-29-7,100.0,ML,liquid,glass bottle,2024-05-28,1
+ADE-0335,Triton X-100,,Flammable Cabinet,SLCN8144,9036-19-5,500.0,ML,liquid,glass bottle,2024-06-01,1
+ADE-0336,Chloroform >99%,,Flammable Cabinet,SHBN8203,67-66-3,100.0,ML,liquid,glass bottle,2024-06-24,1
+ADE-0337,"Chloroform, anhydrous, >99%",,Flammable Cabinet,SHBN8203,67-66-3,100.0,ML,liquid,glass bottle,2024-06-24,1
+ADE-0338,"Ethanolamine, >98%",,Flammable Cabinet,MKCQ8642,141-43-5,100.0,ML,liquid,glass bottle,2024-07-01,1
+ADE-0339,"Benzyl alcohol, anhydrous, 99.8%",,Flammable Cabinet,SHBR3492,100-51-6,100.0,ML,liquid,glass bottle,2024-07-02,1
+ADE-0340,1-Mthyl-2pyrrolidinone,,Flammable Cabinet,SHBR5197,872-50-4,100.0,ML,liquid,glass bottle,2024-07-02,1
+ADE-0341,"Triethanolamine, >99.0%",,Flammable Cabinet,BCCK9029,102-71-6,100.0,ML,liquid,glass bottle,2024-07-08,1
+ADE-0342,"Chlorobenzene, ACS, 99.5%",,Flammable Cabinet,S14K008,108-90-7,500.0,ML,liquid,glass bottle,2024-10-28,1
+ADE-0343,"Triethylamine, >95%",,Flammable Cabinet,MKCW6400,121-44-8,100.0,ML,liquid,glass bottle,2025-01-14,1
+ADE-0344,N-Hexane,,Flammable Cabinet,BTBL3296,110-54-3,2.5,LT,liquid,glass bottle,2025-01-16,1
+ADE-0345,"2-Methyltetrahydrofuran, >=99.5%",,Flammable Cabinet,MKCV6353,109-99-9,100.0,ML,liquid,glass bottle,2025-01-27,1
+ADE-0346,"Titanium(IV) isopropoxide, >= 97%",,Flammable Cabinet,BCCH9581,546-68-9,100.0,ML,liquid,glass bottle,2025-02-10,1
+ADE-0347,Allyl Glycidyl Ether,,Flammable Cabinet,IO3EB-KY,106-92-3,25.0,ML,liquid,glass bottle,2025-02-12,1
+ADE-0348,"Glycidyl methacrylate, 97%",,Flammable Cabinet,L11133-18,106-91-2,50.0,G,liquid,glass bottle,2025-02-12,1
+ADE-0349,"Acetone, 99.5%",,Flammable Cabinet,251415,67-64-1,4.0,LT,liquid,plastic bottle,2025-03-19,2
+ADE-0350,"1H, 1H, 2H, 2H-Perfluorodecyltrichlorosilane, 96%",,Flammable Cabinet,N11L042,78560-44-8,5.0,G,liquid,glass bottle,2025-04-15,1
+ADE-0351,Titanium (IV) Tetrachloride,,Flammable Cabinet,A0465837,7550-45-0,100.0,ML,liquid,glass bottle,2025-05-02,1
+ADE-0352,"Acetone, 99.5%",,Flammable Cabinet,240515,67-64-1,4.0,LT,liquid,plastic bottle,2025-05-27,3
+ADE-0353,"Butyl Acetate, HPLC, 99.7%",Sigma,Flammable Cabinet,SHBR4432,123-86-4,1.0,LT,liquid,glass bottle,2025-05-27,1
+ADE-0354,"N,N-Dimethylformamide (DMF), anhydrous, 99.8%",Sigma,Flammable Cabinet,SHBS4662,68-12-2,1.0,LT,liquid,glass bottle,2025-05-27,1
+ADE-0355,"Toluene, >99.8%",,Flammable Cabinet,SHBS8362,108-88-3,1.0,LT,liquid,glass bottle,2025-07-08,1
+ADE-0356,"2-Propanol (IPA), >99.5%",,Flammable Cabinet,244277,67-63-0,4.0,LT,liquid,plastic bottle,2025-09-03,2
+ADE-0357,"Chlorobenzene, anhydrous, >99.8%",,Flammable Cabinet,SHBS5284,108-90-7,100.0,ML,liquid,glass bottle,2025-10-02,1
+ADE-0358,"Chloroform, anhydrous, >99%",,Flammable Cabinet,SHBS2767,67-66-3,1.0,LT,liquid,glass bottle,2025-10-22,1
+ADE-0359,"Ethyl alcohol (Ethanol), 200 proof, anhydrous, >99.5%",,Flammable Cabinet,SHBT0583,64-17-5,500.0,ML,liquid,glass bottle,2025-10-23,1
+ADE-0360,"2-Propanol (IPA), >99.5%",,Flammable Cabinet,252705,67-63-0,4.0,LT,liquid,plastic bottle,2025-11-18,3
+ADE-0361,Acetic Acid (Glacial acetic acid),,Flammable Cabinet,MKCX5585,64-19-7,100.0,ML,liquid,glass bottle,2026-01-30,1
+ADE-0362,"Acetonitrile, >99.8%",,Flammable Cabinet,SHBS8711,75-05-8,100.0,ML,liquid,glass bottle,2026-02-06,1
+ADE-0363,"Acetone, for HPLC, >=99.9%",,Flammable Cabinet,SHBT3974,67-64-1,100.0,ML,liquid,glass bottle,2026-03-27,1
+ADE-0364,Lawesson's reagent 97%,,Flammable Cabinet,10133821,19172-47-5,5.0,G,liquid,glass bottle,,1
+ADE-0365,2-Methylanisole,,Flammable Cabinet,S44964V,578-58-5,100.0,ML,liquid,glass bottle,,1
+ADE-0366,Glycerol,,Flammable Cabinet,SHBH9768,56-61-5,100.0,ML,liquid,glass bottle,,1
+ADE-0367,Diiodomethane 99%,,Flammable Cabinet,SHBF6595V,75-11-6,25.0,ML,liquid,glass bottle,2025-07-08,1
+ADE-0368,"Propylene glycol, MW = 76.11",,Flammable Cabinet,7475J,57-55-6,500.0,ML,liquid,glass bottle,2024-06-24,1
+ADE-0369,"1-Butanol, p.a.",,Flammable Cabinet,B0508091,71-36-3,1.0,LT,liquid,glass bottle,2025-02-12,1
+ADE-0370,Ethyl Acetate,,Flammable Cabinet,177102,141-78-6,4.0,LT,liquid,glass bottle,2025-02-12,1
+ADE-0371,"Ethanolamine, >99.0%",,Flammable Cabinet,MKBZ2590V,141-43-5,500.0,ML,liquid,glass bottle,2026-03-27,1
+ADE-0372,Methanol,,Flammable Cabinet,221018,67-56-1,1.0,LT,liquid,glass bottle,2025-11-18,1
+ADE-0373,5-Methyl-2-hexanone,,Flammable Cabinet,SHBJ2520,110-12-3,1.0,LT,liquid,glass bottle,2026-02-06,1
+ADE-0374,1-Methyl-2-pyrrolidone,,Flammable Cabinet,42014,872-50-4,500.0,ML,liquid,glass bottle,2026-03-27,1
+ADE-0375,"Trichloro(octadecyl)silane, >90%",,Flammable Cabinet,MKCD2158,112-04-9,100.0,G,liquid,glass bottle,2026-03-27,1
+ADE-0376,"Hexane, mixture of isomers, >99%",,Flammable Cabinet,SHBH7308,Sigma 227064-100ml,100.0,ML,liquid,glass bottle,2026-03-27,1
+ADE-0377,Cytop,,Flammable Cabinet,180161,,100.0,G,liquid,glass bottle,2026-03-27,1
+ADE-0378,Triton X-100,,Flammable Cabinet,WXBF0193V,9036-19-5,5.0,ML,liquid,glass bottle,2026-03-27,1
+ADE-0379,Methanol,,Flammable Cabinet,221018,67-56-1,1.0,LT,liquid,glass bottle,2025-02-12,1
+ADE-0380,Methanol,,Flammable Cabinet,221018,67-56-1,1.0,LT,liquid,glass bottle,2025-02-12,1
+ADE-0381,Methanol,,Flammable Cabinet,221018,67-56-1,1.0,LT,liquid,glass bottle,2025-02-12,1
+ADE-0382,Methanol,,Flammable Cabinet,221018,67-56-1,1.0,LT,liquid,glass bottle,2025-02-12,1
+ADE-0383,Methanol,,Flammable Cabinet,221018,67-56-1,1.0,LT,liquid,glass bottle,2025-02-12,1
+ADE-0384,"Acetonitrile, HPLC",,Flammable Cabinet,SHBT5382,75-05-8,1.0,LT,liquid,glass bottle,2026-04-23,1
+ADE-0385,Hexanes,,Flammable Cabinet,175123,110-54-3,4.0,LT,liquid,glass bottle,2025-02-12,1
+ADE-0386,Silver Nitrate,,Flammable Cabinet,MKDB4322,7761-88-8,25.0,G,solid,plastic bottle,2026-04-23,1
+ADE-0387,"Methanol, anhydrous, 99.8%",,Flammable Cabinet,SHBS1574,67-56-1,100.0,ML,liquid,glass bottle,2026-04-10,1
+ADE-0388,"Ethyl alcohol, 200 proof, anhydrous",,Flammable Cabinet,SHBT3322,64-17-5,500.0,ML,liquid,glass bottle,2026-04-10,1
+ADE-0389,"Methanol, anhydrous, 99.8%",,Flammable Cabinet,SHBT4950,67-56-1,1.0,LT,liquid,glass bottle,2026-05-06,1
+ADE-0390,"1-Butanol, 99.9%",,Flammable Cabinet,SHBT6760,71-36-3,100.0,ML,liquid,glass bottle,2026-05-06,1
+ADE-0391,"Methanol, anhydrous, 99.8%",,Flammable Cabinet,SHBS1574,67-56-1,100.0,ML,liquid,glass bottle,2026-05-19,1
+ADE-0392,"Zinc oxide nanoparticles, dispersion",,Flammable Cabinet,MKCV2987,1314-13-2,100.0,G,liquid,glass bottle,2026-06-03,1
+ADE-0393,Tin oxide nanoparticle ink,"2.5 wt%, viscosity 4CP",Flammable Cabinet,MKCZ4977,"71-36-3, 78-92-2, 18282-10-5",10.0,ML,liquid,glass bottle,2026-06-03,1
+ADE-0394,Trimethylolpropane triacrylate,,Flammable Cabinet,MKCZ2435,15625-89-5,100.0,G,liquid,plastic bottle,2026-06-23,1
+ADE-0395,Divinyl Sulfone (stabilized with HQ) (D0959-5G),,Fridge,RJM4A-PD,77-77-0,5.0,g,liquid,glass bottle,2024-11-01,1
+ADE-0396,Poly(ethylene glycol) diglycidyl ether,Mn 500,Fridge,MKCW1178,26403-72-5,100.0,ML,liquid,plastic bottle,2024-11-04,1
+ADE-0397,"Gold Nanoparticles, 100 nm dia","OD 1, Stabilized in citrate buffer",Fridge,MKCW6833,,25.0,ML,liquid,plastic bottle,2024-11-25,1
+ADE-0398,Tris(pentafluorophenyl)borane (BCF),1-Material,Fridge,1M251043,1109-15-5,1.0,G,solid,glass bottle,2025-05-21,1
+ADE-0399,D2O,1-Material,Fridge,SA151882,,250.0,MG,liquid,glass bottle,2025-11-13,1
+ADE-0400,"Divinylbenzene, 80%",,Fridge,MKCZ2696,,250.0,ML,liquid,glass bottle,2026-06-23,1
+ADE-0401,Ferric Chloride (FeCl3),Sigma,Glovebox,451649,7705-08-0,1.0,G,solid,plastic vial,2025-08-04,1
+ADE-0402,P(g2T-T),"1-Material, 28 gm extra",J-V GB Vahid's box,SX12180,,250.0,MG,powder,glass bottle,2025-11-13,1
+ADE-0403,"Sand, Standard, Washed and ignited",,N,47351823,14808-60-7,500.0,g,powder,plastic bottle,,1
+ADE-0404,p-Toluenesulfonic acid monohydrate,98 %,N,05607DC,6192-52-5,500.0,g,powder,plastic bottle,,1
+ADE-0405,Polychloroprene,Chlorine content 45% wt.,N,5,9010-98-4,500.0,g,solid,plastic bottle,,1
+ADE-0406,Poly(ethylene glycol),Mn = 6000,N,BCBS2897V,25322-68-3,1.0,kg,powder,plastic bottle,,1
+ADE-0407,60 Ang 70-230 Mesh ASTM,,N,22-22,4791-010,1.0,kg,powder,plastic bottle,,1
+ADE-0408,"Polyethylene, high density",,N,11208BU,9002-88-4,1.0,kg,solid,plastic bottle,,1
+ADE-0409,Polyethylene,Mn = 1100,N,3,9002-88-4,500.0,g,powder,glass bottle,,1
+ADE-0410,Polypropylene,,N,09115TS,9003-07-0,1.0,kg,solid,plastic bottle,,1
+ADE-0411,"Polyethylene, ultra high Mw",,N,16817LR,9002-88-4,250.0,g,solid,plastic bottle,,1
+ADE-0412,Poly(methyl methacrylate),Mw = 75000,N,25,9011-14-7,500.0,g,powder,plastic bottle,,1
+ADE-0413,Poly(methyl methacrylate),,N,17223PC,9011-14-7,500.0,g,powder,plastic bottle,,2
+ADE-0414,Poly(methyl methacrylate),Mw = 35000,N,22,9011-14-7,1.0,kg,powder,plastic bottle,,1
+ADE-0415,Polystyrene,Mw = 190000,N,2,9003-53-6,500.0,g,powder,plastic bottle,,1
+ADE-0416,"Diphenyl ether, 99%",,Solvent GB,10187596,101-84-8,250.0,G,liquid,glass bottle,2015-12-21,1
+ADE-0417,"Diphenyl ether, >99%",,Solvent GB,,101-84-8,5.0,ML,liquid,glass bottle,2018-01-14,1
+ADE-0418,"1,2,4-Trichlorobenzene, amhydrous, >99%",,Solvent GB,SHBJ9215,120-82-1,100.0,ML,liquid,glass bottle,2018-09-06,1
+ADE-0419,"2,6-Dimethylanisole",,Solvent GB,S62186V,1004-66-6,25.0,G,liquid,glass bottle,2019-01-30,1
+ADE-0420,1-Chloronapthalene,,Solvent GB,Q16F040,90-13-1,50.0,G,liquid,glass bottle,2019-05-14,1
+ADE-0421,"1-Hexyl-3-methylimidazolium hexafluorophosphate, >98%",,Solvent GB,Q4P8L-GM,304680-35-1,5.0,G,liquid,glass bottle,2019-05-15,1
+ADE-0422,"1-Hexyl-3-methylimidazolium bis(trifluormethylsulfonyl)imide, >98%",,Solvent GB,UTSQL-JE,382150-50-7,5.0,G,liquid,glass bottle,2019-05-28,1
+ADE-0423,"1-Octyl-3-methylimidazolium hexafluorophosphate, 98+%",,Solvent GB,A0402060,304680-36-2,5.0,G,liquid,glass bottle,2019-06-13,1
+ADE-0424,1-Chloronapthalene,,Solvent GB,STBJ0227,90-13-1,100.0,G,liquid,glass bottle,2019-06-18,1
+ADE-0425,"1-Chloronapthalene, 85%",,Solvent GB,A0407952,90-13-1,100.0,ML,liquid,glass bottle,2019-11-01,1
+ADE-0426,Benzyl ether,,Solvent GB,SHBL3455,103-50-4,25.0,G,liquid,glass bottle,2021-01-28,1
+ADE-0427,"1,8-Diiodooctane, >95%",,Solvent GB,2AM2E-IA,24772-63-2,25.0,G,liquid,glass bottle,2021-07-26,1
+ADE-0428,1-Chloronapthalene,,Solvent GB,K20BC-PC,90-13-1,5.0,G,liquid,glass bottle,2021-07-26,1
+ADE-0429,"Dichloromethane, anhydrous, >99.8%",,Solvent GB,SHBP1471,75-09-2,100.0,ML,liquid,glass bottle,2022-02-18,1
+ADE-0430,"2-Propanol (IPA), anhydrous, >99.5%",,Solvent GB,SHBN6065,67-63-0,100.0,ML,liquid,glass bottle,2022-04-01,1
+ADE-0431,"1,2,4-Trimethylbenzene",,Solvent GB,WXBC9428V,95-63-6,25.0,ML,liquid,glass bottle,2022-06-01,1
+ADE-0432,Diphenyl ether,,Solvent GB,S8300778247,101-84-8,100.0,G,liquid,glass bottle,2023-03-08,1
+ADE-0433,"p-Anisaldehyde, 98%",,Solvent GB,MKCQ6292,123-11-5,100.0,G,liquid,glass bottle,2023-03-13,1
+ADE-0434,1-Chloronapthalene,,Solvent GB,TXRHO-DP,90-13-1,5.0,G,liquid,glass bottle,2023-04-19,1
+ADE-0435,Br-2PACz,,Solvent GB,3XGXI-XN,2762888-11-7,500.0,mG,liquid,glass bottle,2024-01-30,1
+ADE-0436,(3-Glycidyloxypropyl)trimethoxysilane,,Solvent GB,STBL0642,2530-83-8,100.0,ML,liquid,glass bottle,2024-02-08,1
+ADE-0437,3-(Trimethoxysilyl)propyl methacrylate,,Solvent GB,MKCR5255,2530-85-0,100.0,ML,liquid,glass bottle,2024-02-08,1
+ADE-0438,"(3-Aminopropyl)triethoxysilane, >98%",,Solvent GB,MKCT1515,919-30-2,100.0,ML,liquid,glass bottle,2024-02-08,1
+ADE-0439,"Toluene, >99.8%",,Solvent GB,SHBR5293,108-88-3,100.0,ML,liquid,glass bottle,2024-05-31,1
+ADE-0440,"Toluene, >99.8%",,Solvent GB,SHBK5628,108-88-3,100.0,ML,liquid,glass bottle,2024-05-31,1
+ADE-0441,"Tetrahydrofuran, anhydrous, 99.9%",,Solvent GB,SHBR6309,109-99-9,100.0,ML,liquid,glass bottle,2024-05-31,1
+ADE-0442,"Hexamethyldisilazane, >99%",,Solvent GB,STBK9636,999-97-3,100.0,ML,liquid,glass bottle,2024-09-01,1
+ADE-0443,Trichloro(octadecyl)silane,,Solvent GB,00002418-79,112-04-9,25.0,G,liquid,glass bottle,2024-09-01,1
+ADE-0444,"Poly[[6-[(1,1,3,3-tetramethylbutyl)amino]-s-triazine-2,4-diyl]-[(2,2,6,6-tetramethyl-4-piperidyl)imino]-hexamethylene-[(2,2,6,6-tetramethyl-4-piperidyl)imino]",,Solvent GB,MKCT3417,71878-19-8,100.0,G,liquid,glass bottle,2024-09-18,1
+ADE-0445,"6-Hydroxyhexylphosphoric acid, >98%",,Solvent GB,20221018SIK7301-11/5,1433996-78-1,250.0,mG,liquid,glass bottle,2024-10-17,1
+ADE-0446,"Tetrahydrofuran, anhydrous, >99.9%",,Solvent GB,SHBR7533,109-99-9,100.0,ML,liquid,glass bottle,2024-10-28,1
+ADE-0447,3-Glycidyloxypropyltrimethoxysilane (G0210-25G),,Solvent GB,DKFPM-AX,2530-83-8,25.0,g,liquid,glass bottle,2024-11-01,1
+ADE-0448,"N,N-Diisopropylethylamine",Mw = 129.24,Solvent GB,SHBR9565,7087-68-5,100.0,ML,Liquid,glass bottle,2025-01-14,1
+ADE-0449,Polybutadiene,Mn = 5000,Solvent GB,MKCT4320,9003-17-2,100.0,ML,lquid,glass bottle,2025-01-21,1
+ADE-0450,"Octadecyltrichlorosilane, 90+%",,Solvent GB,242403,112-04-9,25.0,G,liquid,glass bottle,2025-01-27,1
+ADE-0451,1-Chloronapthalene,,Solvent GB,SDBB0699,90-13-1,100.0,G,liquid,glass bottle,2025-02-04,1
+ADE-0452,"1,2,4-Trichlorobenzene, amhydrous, >99%",,Solvent GB,SHBR1701,120-82-1,100.0,ML,liquid,glass bottle,2025-03-10,1
+ADE-0453,"N,N-Dimethylacetamide",,Solvent GB,SHBS0778,127-19-5,100.0,ML,liquid,glass bottle,2025-03-10,1
+ADE-0454,1-Ethyl-3-methylimidazolium bis(trifluoromethylsulfonyl)imide,,Solvent GB,WXBF2678V,174899-82-2,1.0,g,solid,plastic vial,2025-05-29,1
+ADE-0455,9-Mesityl-10-methylacridinium tetrafluoroborate,,Solvent GB,281846,1442433-71-7,1.0,g,solid,glass bottle,2025-05-29,1
+ADE-0456,10-Methylacridinium Perchlorate,TCI,Solvent GB,I7WDK-EG,26456-05-3,250.0,MG,solid,glass bottle,2025-05-30,1
+ADE-0457,"Lithium Bis(trifluoromethanesulfonimide), 99%",Thermo Scientific,Solvent GB,A0460767,90076-65-6,10.0,G,solid,glass bottle,2025-06-02,1
+ADE-0458,"Chloroform, anhydrous, >99%",,Solvent GB,SHBS1670,67-66-3,100.0,ML,liquid,glass bottle,2025-06-16,1
+ADE-0459,"Methanol, anhydrous, 99.8%",,Solvent GB,SHBS4631,67-56-1,100.0,ML,liquid,glass bottle,2025-10-10,1
+ADE-0460,"O-Xylene, anhydrous, >97%",,Solvent GB,SHBS6769,95-47-6,100.0,ML,liquid,glass bottle,2026-01-02,1
+ADE-0461,"O-Xylene, anhydrous, >97%",,Solvent GB,SHBS6769,95-47-6,100.0,ML,liquid,glass bottle,2026-03-04,1
+ADE-0462,"Chlorobenzene, anhydrous, >99.8%",,Solvent GB,SHBS5284,108-90-7,100.0,ML,liquid,glass bottle,2026-03-04,1
+ADE-0463,"4-Bromoanisole, >=99.0%",,Solvent GB,SDBB2192,104-92-7,50.0,G,liquid,glass bottle,2026-03-04,1
+ADE-0464,"1,2-Dichlorobenzene, anhydrous, 99%",,Solvent GB,SHBS6329,95-50-1,100.0,ML,liquid,glass bottle,2026-03-04,1
+ADE-0465,"1,8-Diiodooctane",,Solvent GB,DD7NN-GJ,24772-63-2,5.0,G,liquid,glass bottle,2026-03-20,1
+ADE-0466,"1,2-Dichlorobenzene, anhydrous, 99%",,Solvent GB,SHBL6199,95-50-1,100.0,ML,liquid,glass bottle,2025-06-02,1
+ADE-0467,"1-Phenylnapthalene, 96%",,Solvent GB,STBC6115V,605-02-7,5.0,G,liquid,glass bottle,2025-06-16,1
+ADE-0468,Mesitylene,,Solvent GB,BCBW4550,108-67-8,5.0,ML,liquid,glass bottle,2025-06-16,1
+ADE-0469,2PACz,,Solvent GB,NXWBF-BG,20999-38-6,5.0,G,liquid,glass bottle,2025-10-10,1
+ADE-0470,"N,N-Diisopropylethylamine",,Solvent GB,SHBP6360,7087-68-5,100.0,ML,liquid,glass bottle,2025-05-29,1
+ADE-0471,"O-Xylene, anhydrous, >97%",,Solvent GB,SHBS6769,95-47-6,100.0,ML,liquid,glass bottle,2026-05-06,1
+ADE-0472,1-Chloronaphthalene,,Solvent GB,TXRHO-WY,90-13-1,5.0,G,liquid,glass bottle,2026-06-12,1
+ADE-0473,"9-Mesityl-3,6-DI-Tert-Butyl-10-Phenylacridinium tetrafluoroborate, >95%",,Vacuum Box,MKCP8934,1810004-87-5,100.0,MG,Powder/Crystals,glass bottle,2025-01-13,1
+ADE-0474,PBTTT-C14,"High Mw, 1-Material",Vacuum box,SX12046,,100.0,MG,powder,glass bottle,2025-02-03,1
+ADE-0475,P(g32T-T),"Mw ~ 40K, PDI ~ 2",Vacuum Box,SX11106P,,100.0,MG,powder,glass bottle,2025-02-12,1
+ADE-0476,P(g32T-TT),"Mw ~ 40K, PDI ~ 2.5",Vacuum Box,SX12016,,100.0,MG,powder,glass bottle,2025-02-12,1
+ADE-0477,F2-TCNQ (OR F2TCNQ). p-dopant,,Vacuum Box,TD3200,,100.0,MG,powder,glass bottle,2025-04-04,1
+ADE-0478,P3MEEMT,1-Material,Vacuum Box,1M251061MT,,100.0,MG,powder,glass bottle,2025-07-31,1
+ADE-0479,P3MEEET,1-Material,Vacuum Box,1M251061ET,,100.0,MG,powder,glass bottle,2025-07-31,1
+ADE-0480,PTQ10,1-Material,Vacuum Box,SX12030C100,,500.0,MG,powder,glass bottle,2025-08-13,1
+ADE-0481,PTQ10,"1-Material, free for testing",Vacuum Box,SX12062C100,,30.0,MG,powder,glass bottle,2025-08-13,1
+ADE-0482,"F4-TCNQ (OR F4TCNQ), p-dopant",,Vacuum Box,1MSX0709,,100.0,MG,powder,glass bottle,2025-09-02,1
+ADE-0483,"F6-TCNNQ (OR F6TCNQ), p-dopant",,Vacuum Box,SX11138B,,250.0,MG,powder,glass bottle,2025-09-02,1
+ADE-0484,BTP-FTh,1-Material,Vacuum Box,DW13008P,,500.0,MG,powder,glass bottle,2025-09-12,1
+ADE-0485,"F6-TCNNQ (OR F6TCNQ), p-dopant",1-Material,Vacuum Box,SX11138B,,250.0,MG,powder,glass bottle,2025-09-30,1
+ADE-0486,F2-TCNQ (OR F2TCNQ). p-dopant,1-Material,Vacuum Box,1M251072TC,,250.0,MG,powder,glass bottle,2025-09-30,1
+ADE-0487,PDPP3T,1-Material,Vacuum Box,YY20070CH,,100.0,MG,powder,glass bottle,2025-10-10,1
+ADE-0488,PDPP4T,1-Material,Vacuum Box,SX12183CH,,100.0,MG,powder,glass bottle,2025-10-10,1
+ADE-0489,DPP-DTT,1-Material,Vacuum Box,YY26198OD,,100.0,MG,powder,glass bottle,2025-10-10,1
+ADE-0490,BTP-eC9,1-Material,Vacuum Box,DW11277P,,250.0,MG,powder,glass bottle,2025-10-10,1
+ADE-0491,L8-BO,1-Material,Vacuum Box,DW12083P,,250.0,MG,powder,glass bottle,2025-10-10,1
+ADE-0492,BTP-FTh,1-Material,Vacuum Box,DW13008P,,500.0,MG,powder,glass bottle,2025-12-29,1
+ADE-0493,P(g32T-TT),1-Material,Vacuum Box,SX13039CH,,250.0,MG,powder,glass bottle,2026-02-26,1
+ADE-0494,"F4-TCNQ (OR F4TCNQ), p-dopant",,Vacuum Box,1MSX0709,,250.0,MG,powder,glass bottle,2026-03-24,1
+ADE-0495,"PM6, 95-110K",Watson International,Vacuum Box,LXZ512P07,,250.0,MG,powder,glass bottle,2026-03-27,1
+ADE-0496,"BTP-eC9, 99%",Watson International,Vacuum Box,QY510P11-02,,500.0,MG,powder,glass bottle,2026-03-27,1
+ADE-0497,BTP-4F-P2EH,Watson International,Vacuum Box,QY509P06,,10.0,MG,powder,glass bottle,2026-03-27,1
+ADE-0498,PNDIT-F3N,Watson International,Vacuum Box,HP602506,,100.0,MG,powder,glass bottle,2026-04-20,1
+ADE-0499,L8-BO,Watson International,Vacuum Box,QY506P10,,500.0,MG,powder,glass bottle,2026-03-27,1
+ADE-0500,"P3HT, Regiorandom (RRa)",1-Material,Vacuum Box,BS2307,,500.0,MG,powder,glass bottle,2026-06-18,1
+ADE-0501,PBTTT-C14,1-Material,Vacuum Box,YY29198CB,,500.0,MG,powder,glass bottle,2026-06-18,1
+ADE-0502,"P3HT, High Regioregular, High-RR",1-Material,Vacuum Box,SX13094CH,,500.0,MG,powder,glass bottle,2026-06-18,1
+ADE-0503,PM6 P05,Watson International,,LXZ506P05,1802013-83-7,250.0,MG,powder,glass bottle,2025-11-03,1
+ADE-0504,D18 S29b,Watson International,,LXZ508S29b,2433725-54-1,250.0,MG,powder,glass bottle,2025-11-03,1
+ADE-0505,PTQ10 S03,Watson International,,LXZ507S03,2270233-86-6,500.0,MG,powder,glass bottle,2025-11-03,1
+ADE-0506,2-PACz,Watson International,,XJW503P02b,20999-38-6,100.0,MG,powder,glass bottle,2025-11-03,1
+ADE-0507,BTP-P2EH,Watson International,,QY502S01,,100.0,MG,powder,glass bottle,2025-11-03,1
+ADE-0508,BTP-FTh,1-Material,PolyPV Vacuum Dess,DW12274P,,250.0,MG,powder,glass bottle,2026-06-29,1
+ADE-0509,BTP-FTh,1-Material,PolyPV Vacuum Dess,DW13008P,,240.0,MG,powder,glass bottle,2026-06-29,1
+ADE-0510,"Chloroform, anhydrous, 99%",,Solvent GB,SHBT7416,67-66-3,100.0,ML,liquid,glass bottle,2026-07-08,1
+ADE-0511,Tetrabutylammonium bis-trifluoromethanesulfonimidate,>= 99%,Solvent GB,BCCJ6449,210230-40-3,5.0,g,granules,Plastic bottle,2026-07-16,1.0
+ADE-0512,Tetrabutylammonium tetrafluoroborate,99%,Solvent GB,BCCL0841,429-42-5,25.0,g,powder,Plastic bottle,2026-07-16,1.0
+ADE-0513,Tetrabutylammonium hexafluorophosphate,98%,Solvent GB,BCCP5111,3109-63-5,25.0,g,powder,Plastic bottle,2026-07-22,1.0
